@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio | Web Developer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">MyPortfolio.</h2>
+
+            <ul id="navLinks">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="projects.html">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button class="menu-btn" onclick="toggleMenu()">☰</button>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-text">
+            <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+
+            <h1>Hello, I'm a <span>Web Developer</span></h1>
+
+            <p>
+                I create simple, attractive and user-friendly
+                websites using HTML, CSS and JavaScript.
+            </p>
+
+            <a href="projects.html" class="btn">View My Projects</a>
+        </div>
+
+        <div class="hero-card">
+            <div class="profile-icon">WD</div>
+            <h2>Web Developer</h2>
+            <p>Creative | Beginner | Passionate</p>
+        </div>
+    </section>
+
+    <section id="about" class="about section">
+        <h2>About Me</h2>
+        <p>
+            I am a computer science student interested in
+            web development. I enjoy learning new technologies
+            and creating creative websites.
+        </p>
+    </section>
+
+    <section class="skills section">
+        <h2>My Skills</h2>
+
+        <div class="skill-container">
+            <div class="skill-box">
+                <h3>HTML</h3>
+                <p>Website Structure</p>
+            </div>
+
+            <div class="skill-box">
+                <h3>CSS</h3>
+                <p>Website Styling</p>
+            </div>
+
+            <div class="skill-box">
+                <h3>JavaScript</h3>
+                <p>Website Interaction</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact section">
+        <h2>Contact Me</h2>
+        <p>Have a project idea? Let's connect!</p>
+
+        <button class="btn" onclick="showMessage()">
+            Say Hello
+        </button>
+    </section>
+
+    <footer>
+        <p>© 2026 My Portfolio | All Rights Reserved</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

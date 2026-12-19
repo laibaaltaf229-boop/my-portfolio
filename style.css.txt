@@ -1,0 +1,59 @@
+
+/* Basic Settings */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Website Background */
+body {
+    background-color: #f0f6ff;
+    font-family: Arial, sans-serif;
+    color: #183153;
+}
+
+/* Main Heading */
+h1 {
+    color: #1261a0;
+    font-size: 40px;
+    text-align: center;
+    margin-top: 50px;
+}
+
+/* Second Heading */
+h2 {
+    color: #1769aa;
+    text-align: center;
+    margin: 20px;
+}
+
+/* Paragraph */
+p {
+    font-size: 18px;
+    text-align: center;
+    line-height: 1.7;
+    margin: 15px;
+}
+
+/* Header */
+header {
+    background-color: white;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 2px 8px #ccd8e5;
+}
+
+/* Buttons */
+button {
+    background-color: #1769aa;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #0b4778;
+}
